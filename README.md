@@ -1,8 +1,7 @@
 # Certified Multi-Source Integrity for Structured Agent Actions
 
 Reproduction code and data for the submission *Certified Multi-Source Integrity
-for Structured Agent Actions*. The repository is anonymized for double-blind
-review.
+for Structured Agent Actions*. 
 
 The certifier admits a policy-bound structured agent action only when each field
 clears the rule that suits its evidence structure: a bounded corruption radius
