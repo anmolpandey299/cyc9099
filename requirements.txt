@@ -1,0 +1,9 @@
+# No third-party dependencies are required to reproduce the paper's results.
+# Every script uses the Python standard library only (Python 3.10+).
+#
+# Optional: matplotlib is used ONLY by the --plot flag of
+# adaptive_attack_harness.py, which renders a PNG of the safety-utility frontier.
+# The paper draws this figure in TikZ, so matplotlib is not needed to reproduce
+# any result. Uncomment if you want the PNG.
+#
+# matplotlib>=3.5

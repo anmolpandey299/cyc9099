@@ -1,0 +1,2778 @@
+{
+  "repos": 307,
+  "resolved": 307,
+  "missing": 0,
+  "median_stars": 260,
+  "median_age": 11.1,
+  "median_contrib": 13,
+  "thresholds": {
+    "loose  (>=1yr, >=20*, >=2 contrib)": 261,
+    "medium (>=2yr, >=50*, >=3 contrib)": 227,
+    "strict (>=3yr, >=200*,>=5 contrib)": 162
+  },
+  "records": [
+    {
+      "repo": "facebook/react",
+      "pkg": "react",
+      "stars": 245973,
+      "forks": 51076,
+      "age": 13.075975359342916,
+      "archived": false,
+      "contributors": 1988
+    },
+    {
+      "repo": "vercel/next.js",
+      "pkg": "next",
+      "stars": 140111,
+      "forks": 31235,
+      "age": 9.705681040383299,
+      "archived": false,
+      "contributors": 4105
+    },
+    {
+      "repo": "vuejs/core",
+      "pkg": "vue",
+      "stars": 53858,
+      "forks": 9152,
+      "age": 8.02464065708419,
+      "archived": false,
+      "contributors": 626
+    },
+    {
+      "repo": "expressjs/express",
+      "pkg": "express",
+      "stars": 69219,
+      "forks": 23795,
+      "age": 16.985626283367555,
+      "archived": false,
+      "contributors": 384
+    },
+    {
+      "repo": "webpack/webpack",
+      "pkg": "webpack",
+      "stars": 65849,
+      "forks": 9352,
+      "age": 14.28062970568104,
+      "archived": false,
+      "contributors": 985
+    },
+    {
+      "repo": "microsoft/typescript",
+      "pkg": "typescript",
+      "stars": 109353,
+      "forks": 13444,
+      "age": 12.010951403148528,
+      "archived": false,
+      "contributors": 941
+    },
+    {
+      "repo": "eslint/eslint",
+      "pkg": "eslint",
+      "stars": 27369,
+      "forks": 5029,
+      "age": 12.974674880219029,
+      "archived": false,
+      "contributors": 1214
+    },
+    {
+      "repo": "axios/axios",
+      "pkg": "axios",
+      "stars": 109080,
+      "forks": 11725,
+      "age": 11.838466803559205,
+      "archived": false,
+      "contributors": 635
+    },
+    {
+      "repo": "vitejs/vite",
+      "pkg": "vite",
+      "stars": 81568,
+      "forks": 8325,
+      "age": 6.165639972621492,
+      "archived": false,
+      "contributors": 1301
+    },
+    {
+      "repo": "rollup/rollup",
+      "pkg": "rollup",
+      "stars": 26288,
+      "forks": 1753,
+      "age": 11.101984941820671,
+      "archived": false,
+      "contributors": 453
+    },
+    {
+      "repo": "jestjs/jest",
+      "pkg": "jest",
+      "stars": 45461,
+      "forks": 6663,
+      "age": 12.528405201916495,
+      "archived": false,
+      "contributors": 1749
+    },
+    {
+      "repo": "babel/babel",
+      "pkg": "@babel/core",
+      "stars": 44004,
+      "forks": 5830,
+      "age": 11.728952772073923,
+      "archived": false,
+      "contributors": 1253
+    },
+    {
+      "repo": "lodash/lodash",
+      "pkg": "lodash",
+      "stars": 61231,
+      "forks": 7175,
+      "age": 14.203969883641342,
+      "archived": false,
+      "contributors": 264
+    },
+    {
+      "repo": "chalk/chalk",
+      "pkg": "chalk",
+      "stars": 23258,
+      "forks": 1000,
+      "age": 12.881587953456537,
+      "archived": false,
+      "contributors": 67
+    },
+    {
+      "repo": "tj/commander.js",
+      "pkg": "commander",
+      "stars": 28280,
+      "forks": 1756,
+      "age": 14.850102669404517,
+      "archived": false,
+      "contributors": 199
+    },
+    {
+      "repo": "node-fetch/node-fetch",
+      "pkg": "node-fetch",
+      "stars": 8859,
+      "forks": 1052,
+      "age": 11.40041067761807,
+      "archived": false,
+      "contributors": 116
+    },
+    {
+      "repo": "motdotla/dotenv",
+      "pkg": "dotenv",
+      "stars": 20476,
+      "forks": 945,
+      "age": 12.960985626283367,
+      "archived": false,
+      "contributors": 111
+    },
+    {
+      "repo": "prettier/prettier",
+      "pkg": "prettier",
+      "stars": 52076,
+      "forks": 4745,
+      "age": 9.557837097878165,
+      "archived": false,
+      "contributors": 819
+    },
+    {
+      "repo": "tailwindlabs/tailwindcss",
+      "pkg": "tailwindcss",
+      "stars": 95667,
+      "forks": 5299,
+      "age": 8.706365503080082,
+      "archived": false,
+      "contributors": 364
+    },
+    {
+      "repo": "postcss/postcss",
+      "pkg": "postcss",
+      "stars": 28967,
+      "forks": 1594,
+      "age": 12.736481861738536,
+      "archived": false,
+      "contributors": 440
+    },
+    {
+      "repo": "vercel/styled-jsx",
+      "pkg": "styled-jsx",
+      "stars": 7786,
+      "forks": 267,
+      "age": 9.541409993155373,
+      "archived": false,
+      "contributors": 81
+    },
+    {
+      "repo": "swc-project/swc",
+      "pkg": "@swc/helpers",
+      "stars": 34101,
+      "forks": 1425,
+      "age": 8.49555099247091,
+      "archived": false,
+      "contributors": 367
+    },
+    {
+      "repo": "browserslist/caniuse-lite",
+      "pkg": "caniuse-lite",
+      "stars": 611,
+      "forks": 83,
+      "age": 9.396303901437372,
+      "archived": false,
+      "contributors": 15
+    },
+    {
+      "repo": "web-platform-dx/baseline-browser-mapping",
+      "pkg": "baseline-browser-mapping",
+      "stars": 57,
+      "forks": 20,
+      "age": 1.273100616016427,
+      "archived": false,
+      "contributors": 11
+    },
+    {
+      "repo": "ljharb/qs",
+      "pkg": "qs",
+      "stars": 8939,
+      "forks": 889,
+      "age": 11.906913073237508,
+      "archived": false,
+      "contributors": 79
+    },
+    {
+      "repo": "dougwilson/nodejs-depd",
+      "pkg": "depd",
+      "stars": 329,
+      "forks": 40,
+      "age": 12.016427104722792,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "jshttp/etag",
+      "pkg": "etag",
+      "stars": 266,
+      "forks": 41,
+      "age": 11.854893908282,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "isaacs/once",
+      "pkg": "once",
+      "stars": 225,
+      "forks": 27,
+      "age": 13.850787132101301,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "pillarjs/send",
+      "pkg": "send",
+      "stars": 811,
+      "forks": 201,
+      "age": 13.963039014373717,
+      "archived": false,
+      "contributors": 36
+    },
+    {
+      "repo": "jshttp/vary",
+      "pkg": "vary",
+      "stars": 65,
+      "forks": 15,
+      "age": 12.043805612594113,
+      "archived": false,
+      "contributors": 8
+    },
+    {
+      "repo": "debug-js/debug",
+      "pkg": "debug",
+      "stars": 11445,
+      "forks": 980,
+      "age": 14.559890485968515,
+      "archived": false,
+      "contributors": 121
+    },
+    {
+      "repo": "jshttp/fresh",
+      "pkg": "fresh",
+      "stars": 163,
+      "forks": 33,
+      "age": 14.026009582477755,
+      "archived": false,
+      "contributors": 21
+    },
+    {
+      "repo": "jshttp/cookie",
+      "pkg": "cookie",
+      "stars": 1488,
+      "forks": 182,
+      "age": 14.061601642710473,
+      "archived": false,
+      "contributors": 48
+    },
+    {
+      "repo": "pillarjs/router",
+      "pkg": "router",
+      "stars": 448,
+      "forks": 124,
+      "age": 11.841204654346338,
+      "archived": false,
+      "contributors": 27
+    },
+    {
+      "repo": "jshttp/accepts",
+      "pkg": "accepts",
+      "stars": 266,
+      "forks": 50,
+      "age": 12.479123887748118,
+      "archived": false,
+      "contributors": 16
+    },
+    {
+      "repo": "jshttp/type-is",
+      "pkg": "type-is",
+      "stars": 230,
+      "forks": 38,
+      "age": 12.479123887748118,
+      "archived": false,
+      "contributors": 21
+    },
+    {
+      "repo": "pillarjs/parseurl",
+      "pkg": "parseurl",
+      "stars": 188,
+      "forks": 35,
+      "age": 12.28747433264887,
+      "archived": false,
+      "contributors": 9
+    },
+    {
+      "repo": "jshttp/statuses",
+      "pkg": "statuses",
+      "stars": 285,
+      "forks": 30,
+      "age": 12.27378507871321,
+      "archived": false,
+      "contributors": 15
+    },
+    {
+      "repo": "pillarjs/encodeurl",
+      "pkg": "encodeurl",
+      "stars": 39,
+      "forks": 23,
+      "age": 10.03422313483915,
+      "archived": false,
+      "contributors": 9
+    },
+    {
+      "repo": "jshttp/mime-types",
+      "pkg": "mime-types",
+      "stars": 1465,
+      "forks": 147,
+      "age": 12.136892539356605,
+      "archived": false,
+      "contributors": 21
+    },
+    {
+      "repo": "jshttp/proxy-addr",
+      "pkg": "proxy-addr",
+      "stars": 140,
+      "forks": 33,
+      "age": 12.128678986995208,
+      "archived": false,
+      "contributors": 9
+    },
+    {
+      "repo": "expressjs/body-parser",
+      "pkg": "body-parser",
+      "stars": 5499,
+      "forks": 757,
+      "age": 12.454483230663929,
+      "archived": false,
+      "contributors": 44
+    },
+    {
+      "repo": "component/escape-html",
+      "pkg": "escape-html",
+      "stars": 490,
+      "forks": 66,
+      "age": 13.842573579739904,
+      "archived": false,
+      "contributors": 8
+    },
+    {
+      "repo": "jshttp/http-errors",
+      "pkg": "http-errors",
+      "stars": 1561,
+      "forks": 115,
+      "age": 11.780971937029431,
+      "archived": false,
+      "contributors": 23
+    },
+    {
+      "repo": "jshttp/on-finished",
+      "pkg": "on-finished",
+      "stars": 404,
+      "forks": 51,
+      "age": 12.498288843258042,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "jshttp/content-type",
+      "pkg": "content-type",
+      "stars": 143,
+      "forks": 38,
+      "age": 11.381245722108146,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "pillarjs/finalhandler",
+      "pkg": "finalhandler",
+      "stars": 232,
+      "forks": 55,
+      "age": 12.041067761806982,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "jshttp/range-parser",
+      "pkg": "range-parser",
+      "stars": 96,
+      "forks": 25,
+      "age": 14.026009582477755,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "expressjs/serve-static",
+      "pkg": "serve-static",
+      "stars": 1421,
+      "forks": 242,
+      "age": 12.292950034223136,
+      "archived": false,
+      "contributors": 22
+    },
+    {
+      "repo": "visionmedia/node-cookie-signature",
+      "pkg": "cookie-signature",
+      "stars": 193,
+      "forks": 36,
+      "age": 13.681040383299111,
+      "archived": false,
+      "contributors": 11
+    },
+    {
+      "repo": "sindresorhus/merge-descriptors",
+      "pkg": "merge-descriptors",
+      "stars": 157,
+      "forks": 29,
+      "age": 12.640657084188911,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "jshttp/content-disposition",
+      "pkg": "content-disposition",
+      "stars": 244,
+      "forks": 49,
+      "age": 11.75359342915811,
+      "archived": false,
+      "contributors": 17
+    },
+    {
+      "repo": "definitelytyped/definitelytyped",
+      "pkg": "@types/estree",
+      "stars": 51290,
+      "forks": 30441,
+      "age": 13.708418891170432,
+      "archived": false,
+      "contributors": 22048
+    },
+    {
+      "repo": "xtuc/webassemblyjs",
+      "pkg": "@webassemblyjs/ast",
+      "stars": 831,
+      "forks": 96,
+      "age": 8.544832306639288,
+      "archived": false,
+      "contributors": 44
+    },
+    {
+      "repo": "acornjs/acorn",
+      "pkg": "acorn",
+      "stars": 11403,
+      "forks": 1035,
+      "age": 13.738535249828884,
+      "archived": false,
+      "contributors": 143
+    },
+    {
+      "repo": "nicolo-ribaudo/acorn-import-phases",
+      "pkg": "acorn-import-phases",
+      "stars": 3,
+      "forks": 2,
+      "age": 1.218343600273785,
+      "archived": false,
+      "contributors": 3
+    },
+    {
+      "repo": "browserslist/browserslist",
+      "pkg": "browserslist",
+      "stars": 13540,
+      "forks": 767,
+      "age": 11.51813826146475,
+      "archived": false,
+      "contributors": 198
+    },
+    {
+      "repo": "samccone/chrome-trace-event",
+      "pkg": "chrome-trace-event",
+      "stars": 30,
+      "forks": 5,
+      "age": 8.479123887748118,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "webpack/enhanced-resolve",
+      "pkg": "enhanced-resolve",
+      "stars": 984,
+      "forks": 205,
+      "age": 13.853524982888432,
+      "archived": false,
+      "contributors": 83
+    },
+    {
+      "repo": "guybedford/es-module-lexer",
+      "pkg": "es-module-lexer",
+      "stars": 1022,
+      "forks": 54,
+      "age": 6.869267624914442,
+      "archived": false,
+      "contributors": 25
+    },
+    {
+      "repo": "eslint/js",
+      "pkg": "eslint-scope",
+      "stars": 2381,
+      "forks": 227,
+      "age": 11.540041067761807,
+      "archived": false,
+      "contributors": 71
+    },
+    {
+      "repo": "gozala/events",
+      "pkg": "events",
+      "stars": 1409,
+      "forks": 174,
+      "age": 15.16495550992471,
+      "archived": false,
+      "contributors": 17
+    },
+    {
+      "repo": "fitzgen/glob-to-regexp",
+      "pkg": "glob-to-regexp",
+      "stars": 150,
+      "forks": 24,
+      "age": 12.928131416837783,
+      "archived": true,
+      "contributors": 10
+    },
+    {
+      "repo": "isaacs/node-graceful-fs",
+      "pkg": "graceful-fs",
+      "stars": 1302,
+      "forks": 150,
+      "age": 14.921286789869953,
+      "archived": false,
+      "contributors": 31
+    },
+    {
+      "repo": "webpack/loader-runner",
+      "pkg": "loader-runner",
+      "stars": 307,
+      "forks": 64,
+      "age": 10.464065708418891,
+      "archived": false,
+      "contributors": 16
+    },
+    {
+      "repo": "jshttp/mime-db",
+      "pkg": "mime-db",
+      "stars": 1245,
+      "forks": 287,
+      "age": 11.849418206707734,
+      "archived": false,
+      "contributors": 98
+    },
+    {
+      "repo": "suguru03/neo-async",
+      "pkg": "neo-async",
+      "stars": 652,
+      "forks": 36,
+      "age": 11.575633127994525,
+      "archived": false,
+      "contributors": 21
+    },
+    {
+      "repo": "webpack/schema-utils",
+      "pkg": "schema-utils",
+      "stars": 249,
+      "forks": 41,
+      "age": 9.390828199863108,
+      "archived": false,
+      "contributors": 20
+    },
+    {
+      "repo": "webpack/tapable",
+      "pkg": "tapable",
+      "stars": 3863,
+      "forks": 396,
+      "age": 13.412731006160165,
+      "archived": false,
+      "contributors": 39
+    },
+    {
+      "repo": "webpack/minimizer-webpack-plugin",
+      "pkg": "terser-webpack-plugin",
+      "stars": 1961,
+      "forks": 166,
+      "age": 7.887748117727583,
+      "archived": false,
+      "contributors": 40
+    },
+    {
+      "repo": "webpack/watchpack",
+      "pkg": "watchpack",
+      "stars": 397,
+      "forks": 109,
+      "age": 11.759069130732374,
+      "archived": false,
+      "contributors": 37
+    },
+    {
+      "repo": "webpack/webpack-sources",
+      "pkg": "webpack-sources",
+      "stars": 273,
+      "forks": 78,
+      "age": 10.464065708418891,
+      "archived": false,
+      "contributors": 32
+    },
+    {
+      "repo": "eslint-community/eslint-utils",
+      "pkg": "@eslint-community/eslint-utils",
+      "stars": 23,
+      "forks": 12,
+      "age": 3.583846680355921,
+      "archived": false,
+      "contributors": 10
+    },
+    {
+      "repo": "eslint-community/regexpp",
+      "pkg": "@eslint-community/regexpp",
+      "stars": 30,
+      "forks": 7,
+      "age": 3.561943874058864,
+      "archived": false,
+      "contributors": 13
+    },
+    {
+      "repo": "eslint/rewrite",
+      "pkg": "@eslint/config-array",
+      "stars": 338,
+      "forks": 47,
+      "age": 2.1574264202600957,
+      "archived": false,
+      "contributors": 24
+    },
+    {
+      "repo": "humanwhocodes/humanfs",
+      "pkg": "@humanfs/node",
+      "stars": 548,
+      "forks": 14,
+      "age": 2.521560574948665,
+      "archived": false,
+      "contributors": 9
+    },
+    {
+      "repo": "humanwhocodes/module-importer",
+      "pkg": "@humanwhocodes/module-importer",
+      "stars": 26,
+      "forks": 6,
+      "age": 3.8412046543463383,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "humanwhocodes/retry",
+      "pkg": "@humanwhocodes/retry",
+      "stars": 62,
+      "forks": 5,
+      "age": 2.425735797399042,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "ajv-validator/ajv",
+      "pkg": "ajv",
+      "stars": 14740,
+      "forks": 987,
+      "age": 11.08829568788501,
+      "archived": false,
+      "contributors": 212
+    },
+    {
+      "repo": "moxystudio/node-cross-spawn",
+      "pkg": "cross-spawn",
+      "stars": 1173,
+      "forks": 140,
+      "age": 11.97535934291581,
+      "archived": false,
+      "contributors": 22
+    },
+    {
+      "repo": "sindresorhus/escape-string-regexp",
+      "pkg": "escape-string-regexp",
+      "stars": 598,
+      "forks": 59,
+      "age": 11.991786447638603,
+      "archived": false,
+      "contributors": 8
+    },
+    {
+      "repo": "estools/esquery",
+      "pkg": "esquery",
+      "stars": 888,
+      "forks": 95,
+      "age": 12.933607118412047,
+      "archived": false,
+      "contributors": 23
+    },
+    {
+      "repo": "estools/esutils",
+      "pkg": "esutils",
+      "stars": 123,
+      "forks": 28,
+      "age": 12.569472963723477,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "epoberezkin/fast-deep-equal",
+      "pkg": "fast-deep-equal",
+      "stars": 2048,
+      "forks": 113,
+      "age": 9.013004791238878,
+      "archived": false,
+      "contributors": 15
+    },
+    {
+      "repo": "jaredwray/cacheable",
+      "pkg": "file-entry-cache",
+      "stars": 1987,
+      "forks": 202,
+      "age": 13.204654346338124,
+      "archived": false,
+      "contributors": 111
+    },
+    {
+      "repo": "sindresorhus/find-up",
+      "pkg": "find-up",
+      "stars": 640,
+      "forks": 49,
+      "age": 10.803559206023271,
+      "archived": false,
+      "contributors": 17
+    },
+    {
+      "repo": "gulpjs/glob-parent",
+      "pkg": "glob-parent",
+      "stars": 83,
+      "forks": 51,
+      "age": 11.436002737850787,
+      "archived": false,
+      "contributors": 10
+    },
+    {
+      "repo": "kaelzhang/node-ignore",
+      "pkg": "ignore",
+      "stars": 496,
+      "forks": 48,
+      "age": 12.802190280629706,
+      "archived": false,
+      "contributors": 22
+    },
+    {
+      "repo": "jensyt/imurmurhash-js",
+      "pkg": "imurmurhash",
+      "stars": 104,
+      "forks": 7,
+      "age": 12.8870636550308,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "micromatch/is-glob",
+      "pkg": "is-glob",
+      "stars": 96,
+      "forks": 13,
+      "age": 11.507186858316222,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "samn/json-stable-stringify",
+      "pkg": "json-stable-stringify-without-jsonify",
+      "stars": 13,
+      "forks": 3,
+      "age": 9.51129363449692,
+      "archived": false,
+      "contributors": 8
+    },
+    {
+      "repo": "isaacs/minimatch",
+      "pkg": "minimatch",
+      "stars": 3514,
+      "forks": 380,
+      "age": 14.932238193018481,
+      "archived": false,
+      "contributors": 36
+    },
+    {
+      "repo": "litejs/natural-compare-lite",
+      "pkg": "natural-compare",
+      "stars": 114,
+      "forks": 9,
+      "age": 13.221081451060916,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "gkz/optionator",
+      "pkg": "optionator",
+      "stars": 166,
+      "forks": 17,
+      "age": 12.698151950718685,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "form-data/form-data",
+      "pkg": "form-data",
+      "stars": 2351,
+      "forks": 393,
+      "age": 15.099247091033538,
+      "archived": false,
+      "contributors": 47
+    },
+    {
+      "repo": "rob--w/proxy-from-env",
+      "pkg": "proxy-from-env",
+      "stars": 71,
+      "forks": 34,
+      "age": 10.335386721423683,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "follow-redirects/follow-redirects",
+      "pkg": "follow-redirects",
+      "stars": 582,
+      "forks": 184,
+      "age": 13.596167008898014,
+      "archived": false,
+      "contributors": 36
+    },
+    {
+      "repo": "tootallnate/proxy-agents",
+      "pkg": "https-proxy-agent",
+      "stars": 1145,
+      "forks": 277,
+      "age": 12.947296372347708,
+      "archived": false,
+      "contributors": 48
+    },
+    {
+      "repo": "rolldown/rolldown",
+      "pkg": "rolldown",
+      "stars": 13792,
+      "forks": 793,
+      "age": 2.757015742642026,
+      "archived": false,
+      "contributors": 188
+    },
+    {
+      "repo": "micromatch/picomatch",
+      "pkg": "picomatch",
+      "stars": 1272,
+      "forks": 118,
+      "age": 7.624914442162902,
+      "archived": false,
+      "contributors": 29
+    },
+    {
+      "repo": "superchupudev/tinyglobby",
+      "pkg": "tinyglobby",
+      "stars": 535,
+      "forks": 27,
+      "age": 1.9137577002053388,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "parcel-bundler/lightningcss",
+      "pkg": "lightningcss",
+      "stars": 7580,
+      "forks": 283,
+      "age": 4.695414099931554,
+      "archived": false,
+      "contributors": 99
+    },
+    {
+      "repo": "sindresorhus/import-local",
+      "pkg": "import-local",
+      "stars": 154,
+      "forks": 13,
+      "age": 9.130732375085557,
+      "archived": false,
+      "contributors": 8
+    },
+    {
+      "repo": "thlorenz/convert-source-map",
+      "pkg": "convert-source-map",
+      "stars": 171,
+      "forks": 62,
+      "age": 13.273100616016427,
+      "archived": false,
+      "contributors": 27
+    },
+    {
+      "repo": "lukeed/empathic",
+      "pkg": "empathic",
+      "stars": 364,
+      "forks": 9,
+      "age": 1.7987679671457906,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "loganfsmyth/gensync",
+      "pkg": "gensync",
+      "stars": 94,
+      "forks": 15,
+      "age": 8.123203285420944,
+      "archived": false,
+      "contributors": 3
+    },
+    {
+      "repo": "wooorm/import-meta-resolve",
+      "pkg": "import-meta-resolve",
+      "stars": 145,
+      "forks": 18,
+      "age": 5.103353867214237,
+      "archived": false,
+      "contributors": 9
+    },
+    {
+      "repo": "json5/json5",
+      "pkg": "json5",
+      "stars": 7132,
+      "forks": 276,
+      "age": 14.067077344284737,
+      "archived": false,
+      "contributors": 29
+    },
+    {
+      "repo": "sxzz/obug",
+      "pkg": "obug",
+      "stars": 76,
+      "forks": 4,
+      "age": 0.6050650239561944,
+      "archived": false,
+      "contributors": 122
+    },
+    {
+      "repo": "npm/node-semver",
+      "pkg": "semver",
+      "stars": 5440,
+      "forks": 578,
+      "age": 15.353867214236825,
+      "archived": false,
+      "contributors": 107
+    },
+    {
+      "repo": "node-fetch/fetch-blob",
+      "pkg": "fetch-blob",
+      "stars": 64,
+      "forks": 36,
+      "age": 7.099247091033539,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "jimmywarting/formdata",
+      "pkg": "formdata-polyfill",
+      "stars": 359,
+      "forks": 103,
+      "age": 9.670088980150581,
+      "archived": false,
+      "contributors": 20
+    },
+    {
+      "repo": "ai/nanoid",
+      "pkg": "nanoid",
+      "stars": 26822,
+      "forks": 855,
+      "age": 8.876112251882272,
+      "archived": false,
+      "contributors": 150
+    },
+    {
+      "repo": "alexeyraspopov/picocolors",
+      "pkg": "picocolors",
+      "stars": 1725,
+      "forks": 50,
+      "age": 4.731006160164271,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "7rulnik/source-map-js",
+      "pkg": "source-map-js",
+      "stars": 103,
+      "forks": 14,
+      "age": 5.426420260095825,
+      "archived": false,
+      "contributors": 73
+    },
+    {
+      "repo": "microsoft/tslib",
+      "pkg": "tslib",
+      "stars": 1338,
+      "forks": 146,
+      "age": 11.162217659137577,
+      "archived": false,
+      "contributors": 41
+    },
+    {
+      "repo": "frenic/csstype",
+      "pkg": "csstype",
+      "stars": 1812,
+      "forks": 75,
+      "age": 8.752908966461328,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "rich-harris/magic-string",
+      "pkg": "magic-string",
+      "stars": 2707,
+      "forks": 116,
+      "age": 11.627652292950033,
+      "archived": false,
+      "contributors": 57
+    },
+    {
+      "repo": "rich-harris/estree-walker",
+      "pkg": "estree-walker",
+      "stars": 422,
+      "forks": 36,
+      "age": 11.200547570157427,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "ljharb/side-channel",
+      "pkg": "side-channel",
+      "stars": 18,
+      "forks": 11,
+      "age": 6.551676933607118,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "npm/wrappy",
+      "pkg": "wrappy",
+      "stars": 56,
+      "forks": 23,
+      "age": 11.75359342915811,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "vercel/ms",
+      "pkg": "ms",
+      "stars": 5536,
+      "forks": 323,
+      "age": 14.286105407255304,
+      "archived": false,
+      "contributors": 42
+    },
+    {
+      "repo": "then/is-promise",
+      "pkg": "is-promise",
+      "stars": 282,
+      "forks": 32,
+      "age": 13.492128678986996,
+      "archived": false,
+      "contributors": 13
+    },
+    {
+      "repo": "pillarjs/path-to-regexp",
+      "pkg": "path-to-regexp",
+      "stars": 8596,
+      "forks": 481,
+      "age": 13.883641341546886,
+      "archived": false,
+      "contributors": 41
+    },
+    {
+      "repo": "jshttp/negotiator",
+      "pkg": "negotiator",
+      "stars": 383,
+      "forks": 42,
+      "age": 14.401095140314853,
+      "archived": false,
+      "contributors": 22
+    },
+    {
+      "repo": "jshttp/media-typer",
+      "pkg": "media-typer",
+      "stars": 59,
+      "forks": 16,
+      "age": 12.021902806297057,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "jshttp/forwarded",
+      "pkg": "forwarded",
+      "stars": 61,
+      "forks": 21,
+      "age": 11.748117727583846,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "whitequark/ipaddr.js",
+      "pkg": "ipaddr.js",
+      "stars": 639,
+      "forks": 105,
+      "age": 14.902121834360027,
+      "archived": false,
+      "contributors": 41
+    },
+    {
+      "repo": "visionmedia/bytes.js",
+      "pkg": "bytes",
+      "stars": 475,
+      "forks": 56,
+      "age": 14.026009582477755,
+      "archived": false,
+      "contributors": 20
+    },
+    {
+      "repo": "pillarjs/iconv-lite",
+      "pkg": "iconv-lite",
+      "stars": 3172,
+      "forks": 295,
+      "age": 14.614647501711156,
+      "archived": false,
+      "contributors": 41
+    },
+    {
+      "repo": "stream-utils/raw-body",
+      "pkg": "raw-body",
+      "stars": 400,
+      "forks": 75,
+      "age": 12.766598220396988,
+      "archived": false,
+      "contributors": 18
+    },
+    {
+      "repo": "isaacs/inherits",
+      "pkg": "inherits",
+      "stars": 353,
+      "forks": 85,
+      "age": 15.206023271731691,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "wesleytodd/setprototypeof",
+      "pkg": "setprototypeof",
+      "stars": 53,
+      "forks": 12,
+      "age": 11.375770020533881,
+      "archived": false,
+      "contributors": 5
+    },
+    {
+      "repo": "component/toidentifier",
+      "pkg": "toidentifier",
+      "stars": 6,
+      "forks": 9,
+      "age": 8.503764544832306,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "jonathanong/ee-first",
+      "pkg": "ee-first",
+      "stars": 54,
+      "forks": 7,
+      "age": 12.02737850787132,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "kilian/electron-to-chromium",
+      "pkg": "electron-to-chromium",
+      "stars": 156,
+      "forks": 29,
+      "age": 9.429158110882957,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "chicoxyzzy/node-releases",
+      "pkg": "node-releases",
+      "stars": 38,
+      "forks": 10,
+      "age": 9.596167008898014,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "browserslist/update-db",
+      "pkg": "update-browserslist-db",
+      "stars": 794,
+      "forks": 211,
+      "age": 4.002737850787132,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "estools/esrecurse",
+      "pkg": "esrecurse",
+      "stars": 80,
+      "forks": 18,
+      "age": 11.550992470910336,
+      "archived": false,
+      "contributors": 10
+    },
+    {
+      "repo": "estools/estraverse",
+      "pkg": "estraverse",
+      "stars": 967,
+      "forks": 134,
+      "age": 13.697467488021903,
+      "archived": false,
+      "contributors": 27
+    },
+    {
+      "repo": "ajv-validator/ajv-formats",
+      "pkg": "ajv-formats",
+      "stars": 225,
+      "forks": 43,
+      "age": 5.919233401779603,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "epoberezkin/ajv-keywords",
+      "pkg": "ajv-keywords",
+      "stars": 257,
+      "forks": 50,
+      "age": 10.039698836413416,
+      "archived": false,
+      "contributors": 26
+    },
+    {
+      "repo": "jridgewell/sourcemaps",
+      "pkg": "@jridgewell/trace-mapping",
+      "stars": 47,
+      "forks": 8,
+      "age": 1.5496235455167693,
+      "archived": false,
+      "contributors": 26
+    },
+    {
+      "repo": "terser/terser",
+      "pkg": "terser",
+      "stars": 9295,
+      "forks": 454,
+      "age": 11.441478439425051,
+      "archived": false,
+      "contributors": 266
+    },
+    {
+      "repo": "gkz/levn",
+      "pkg": "levn",
+      "stars": 85,
+      "forks": 8,
+      "age": 12.714579055441478,
+      "archived": false,
+      "contributors": 3
+    },
+    {
+      "repo": "fastify/fast-uri",
+      "pkg": "fast-uri",
+      "stars": 109,
+      "forks": 20,
+      "age": 4.6680355920602326,
+      "archived": false,
+      "contributors": 15
+    },
+    {
+      "repo": "epoberezkin/json-schema-traverse",
+      "pkg": "json-schema-traverse",
+      "stars": 102,
+      "forks": 21,
+      "age": 9.045859000684462,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "floatdrop/require-from-string",
+      "pkg": "require-from-string",
+      "stars": 298,
+      "forks": 33,
+      "age": 10.926762491444217,
+      "archived": true,
+      "contributors": 7
+    },
+    {
+      "repo": "npm/node-which",
+      "pkg": "which",
+      "stars": 353,
+      "forks": 53,
+      "age": 14.872005475701574,
+      "archived": false,
+      "contributors": 21
+    },
+    {
+      "repo": "sindresorhus/path-key",
+      "pkg": "path-key",
+      "stars": 46,
+      "forks": 14,
+      "age": 10.480492813141684,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "kevva/shebang-command",
+      "pkg": "shebang-command",
+      "stars": 24,
+      "forks": 10,
+      "age": 10.546201232032855,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "acornjs/acorn-jsx",
+      "pkg": "acorn-jsx",
+      "stars": 671,
+      "forks": 76,
+      "age": 11.90965092402464,
+      "archived": false,
+      "contributors": 52
+    },
+    {
+      "repo": "sindresorhus/locate-path",
+      "pkg": "locate-path",
+      "stars": 64,
+      "forks": 17,
+      "age": 9.582477754962355,
+      "archived": false,
+      "contributors": 8
+    },
+    {
+      "repo": "sindresorhus/unicorn-magic",
+      "pkg": "unicorn-magic",
+      "stars": 52,
+      "forks": 9,
+      "age": 2.614647501711157,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "jonschlinkert/is-extglob",
+      "pkg": "is-extglob",
+      "stars": 23,
+      "forks": 5,
+      "age": 11.290896646132786,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "juliangruber/brace-expansion",
+      "pkg": "brace-expansion",
+      "stars": 210,
+      "forks": 87,
+      "age": 12.687200547570157,
+      "archived": false,
+      "contributors": 27
+    },
+    {
+      "repo": "gkz/prelude-ls",
+      "pkg": "prelude-ls",
+      "stars": 426,
+      "forks": 58,
+      "age": 14.067077344284737,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "thlorenz/deep-is",
+      "pkg": "deep-is",
+      "stars": 21,
+      "forks": 5,
+      "age": 13.196440793976729,
+      "archived": false,
+      "contributors": 3
+    },
+    {
+      "repo": "jonschlinkert/word-wrap",
+      "pkg": "word-wrap",
+      "stars": 207,
+      "forks": 69,
+      "age": 12.227241615331964,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "gkz/type-check",
+      "pkg": "type-check",
+      "stars": 211,
+      "forks": 17,
+      "age": 12.725530458590006,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "hiddentao/fast-levenshtein",
+      "pkg": "fast-levenshtein",
+      "stars": 612,
+      "forks": 50,
+      "age": 13.177275838466803,
+      "archived": false,
+      "contributors": 10
+    },
+    {
+      "repo": "inspect-js/hasown",
+      "pkg": "hasown",
+      "stars": 2,
+      "forks": 2,
+      "age": 2.6940451745379876,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "alexindigo/asynckit",
+      "pkg": "asynckit",
+      "stars": 25,
+      "forks": 11,
+      "age": 10.091718001368925,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "felixge/node-combined-stream",
+      "pkg": "combined-stream",
+      "stars": 144,
+      "forks": 34,
+      "age": 15.080082135523615,
+      "archived": false,
+      "contributors": 15
+    },
+    {
+      "repo": "es-shims/es-set-tostringtag",
+      "pkg": "es-set-tostringtag",
+      "stars": 2,
+      "forks": 2,
+      "age": 3.4989733059548254,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "oxc-project/oxc",
+      "pkg": "@oxc-project/types",
+      "stars": 21652,
+      "forks": 1081,
+      "age": 3.36208076659822,
+      "archived": false,
+      "contributors": 404
+    },
+    {
+      "repo": "rolldown/plugins",
+      "pkg": "@rolldown/pluginutils",
+      "stars": 16,
+      "forks": 3,
+      "age": 0.33127994524298426,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "thecodrr/fdir",
+      "pkg": "fdir",
+      "stars": 1724,
+      "forks": 70,
+      "age": 6.272416153319644,
+      "archived": false,
+      "contributors": 20
+    },
+    {
+      "repo": "lovell/detect-libc",
+      "pkg": "detect-libc",
+      "stars": 77,
+      "forks": 17,
+      "age": 8.9637234770705,
+      "archived": false,
+      "contributors": 9
+    },
+    {
+      "repo": "sindresorhus/ansi-escapes",
+      "pkg": "ansi-escapes",
+      "stars": 550,
+      "forks": 54,
+      "age": 10.85284052019165,
+      "archived": false,
+      "contributors": 18
+    },
+    {
+      "repo": "watson/ci-info",
+      "pkg": "ci-info",
+      "stars": 364,
+      "forks": 58,
+      "age": 9.66735112936345,
+      "archived": false,
+      "contributors": 34
+    },
+    {
+      "repo": "gruntjs/node-exit-x",
+      "pkg": "exit-x",
+      "stars": 1,
+      "forks": 2,
+      "age": 1.6290212183436004,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "epoberezkin/fast-json-stable-stringify",
+      "pkg": "fast-json-stable-stringify",
+      "stars": 322,
+      "forks": 37,
+      "age": 8.657084188911705,
+      "archived": false,
+      "contributors": 11
+    },
+    {
+      "repo": "sindresorhus/slash",
+      "pkg": "slash",
+      "stars": 337,
+      "forks": 57,
+      "age": 12.922655715263518,
+      "archived": false,
+      "contributors": 8
+    },
+    {
+      "repo": "sindresorhus/pkg-dir",
+      "pkg": "pkg-dir",
+      "stars": 252,
+      "forks": 21,
+      "age": 10.803559206023271,
+      "archived": false,
+      "contributors": 9
+    },
+    {
+      "repo": "sindresorhus/resolve-cwd",
+      "pkg": "resolve-cwd",
+      "stars": 70,
+      "forks": 9,
+      "age": 10.54072553045859,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "yargs/yargs",
+      "pkg": "yargs",
+      "stars": 11494,
+      "forks": 1027,
+      "age": 12.618754277891854,
+      "archived": false,
+      "contributors": 305
+    },
+    {
+      "repo": "lydell/js-tokens",
+      "pkg": "js-tokens",
+      "stars": 555,
+      "forks": 40,
+      "age": 12.284736481861739,
+      "archived": false,
+      "contributors": 5
+    },
+    {
+      "repo": "mathiasbynens/jsesc",
+      "pkg": "jsesc",
+      "stars": 795,
+      "forks": 53,
+      "age": 13.043121149897331,
+      "archived": false,
+      "contributors": 9
+    },
+    {
+      "repo": "isaacs/node-lru-cache",
+      "pkg": "lru-cache",
+      "stars": 5892,
+      "forks": 370,
+      "age": 16.082135523613964,
+      "archived": false,
+      "contributors": 60
+    },
+    {
+      "repo": "jimmywarting/node-domexception",
+      "pkg": "node-domexception",
+      "stars": 12,
+      "forks": 3,
+      "age": 5.06776180698152,
+      "archived": true,
+      "contributors": 2
+    },
+    {
+      "repo": "fb55/entities",
+      "pkg": "entities",
+      "stars": 380,
+      "forks": 75,
+      "age": 14.43668720054757,
+      "archived": false,
+      "contributors": 24
+    },
+    {
+      "repo": "ljharb/es-errors",
+      "pkg": "es-errors",
+      "stars": 10,
+      "forks": 5,
+      "age": 2.379192334017796,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "inspect-js/object-inspect",
+      "pkg": "object-inspect",
+      "stars": 161,
+      "forks": 47,
+      "age": 12.903490759753593,
+      "archived": false,
+      "contributors": 10
+    },
+    {
+      "repo": "ljharb/side-channel-list",
+      "pkg": "side-channel-list",
+      "stars": 3,
+      "forks": 3,
+      "age": 1.5277207392197125,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "ljharb/side-channel-map",
+      "pkg": "side-channel-map",
+      "stars": 1,
+      "forks": 4,
+      "age": 1.5277207392197125,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "ljharb/side-channel-weakmap",
+      "pkg": "side-channel-weakmap",
+      "stars": 1,
+      "forks": 3,
+      "age": 1.5277207392197125,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "chalker/safer-buffer",
+      "pkg": "safer-buffer",
+      "stars": 27,
+      "forks": 24,
+      "age": 8.257357973990418,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "stream-utils/unpipe",
+      "pkg": "unpipe",
+      "stars": 22,
+      "forks": 6,
+      "age": 11.017111567419576,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "dcodeio/long.js",
+      "pkg": "@xtuc/long",
+      "stars": 920,
+      "forks": 206,
+      "age": 13.281314168377824,
+      "archived": false,
+      "contributors": 19
+    },
+    {
+      "repo": "feross/ieee754",
+      "pkg": "@xtuc/ieee754",
+      "stars": 122,
+      "forks": 40,
+      "age": 12.479123887748118,
+      "archived": false,
+      "contributors": 5
+    },
+    {
+      "repo": "lukeed/escalade",
+      "pkg": "escalade",
+      "stars": 153,
+      "forks": 11,
+      "age": 6.0013689253935665,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "jridgewell/resolve-uri",
+      "pkg": "@jridgewell/resolve-uri",
+      "stars": 11,
+      "forks": 7,
+      "age": 6.934976043805612,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "ungap/structured-clone",
+      "pkg": "@ungap/structured-clone",
+      "stars": 323,
+      "forks": 19,
+      "age": 4.640657084188912,
+      "archived": false,
+      "contributors": 3
+    },
+    {
+      "repo": "grncdr/merge-stream",
+      "pkg": "merge-stream",
+      "stars": 212,
+      "forks": 15,
+      "age": 13.032169746748803,
+      "archived": false,
+      "contributors": 11
+    },
+    {
+      "repo": "chalk/supports-color",
+      "pkg": "supports-color",
+      "stars": 369,
+      "forks": 91,
+      "age": 12.881587953456537,
+      "archived": false,
+      "contributors": 42
+    },
+    {
+      "repo": "evanw/node-source-map-support",
+      "pkg": "source-map-support",
+      "stars": 2193,
+      "forks": 222,
+      "age": 13.42094455852156,
+      "archived": false,
+      "contributors": 71
+    },
+    {
+      "repo": "isaacs/isexe",
+      "pkg": "isexe",
+      "stars": 52,
+      "forks": 20,
+      "age": 10.425735797399042,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "sindresorhus/shebang-regex",
+      "pkg": "shebang-regex",
+      "stars": 48,
+      "forks": 11,
+      "age": 11.340177960301164,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "webreflection/flatted",
+      "pkg": "flatted",
+      "stars": 1147,
+      "forks": 97,
+      "age": 8.153319644079398,
+      "archived": false,
+      "contributors": 13
+    },
+    {
+      "repo": "jaredwray/hookified",
+      "pkg": "hookified",
+      "stars": 9,
+      "forks": 1,
+      "age": 1.7987679671457906,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "sindresorhus/p-locate",
+      "pkg": "p-locate",
+      "stars": 80,
+      "forks": 9,
+      "age": 9.582477754962355,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "juliangruber/balanced-match",
+      "pkg": "balanced-match",
+      "stars": 129,
+      "forks": 45,
+      "age": 12.687200547570157,
+      "archived": false,
+      "contributors": 17
+    },
+    {
+      "repo": "ka-weihe/fastest-levenshtein",
+      "pkg": "fastest-levenshtein",
+      "stars": 769,
+      "forks": 27,
+      "age": 7.572895277207392,
+      "archived": false,
+      "contributors": 8
+    },
+    {
+      "repo": "raynos/function-bind",
+      "pkg": "function-bind",
+      "stars": 139,
+      "forks": 27,
+      "age": 13.010266940451745,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "felixge/node-delayed-stream",
+      "pkg": "delayed-stream",
+      "stars": 55,
+      "forks": 15,
+      "age": 15.082819986310746,
+      "archived": false,
+      "contributors": 5
+    },
+    {
+      "repo": "ljharb/get-intrinsic",
+      "pkg": "get-intrinsic",
+      "stars": 34,
+      "forks": 7,
+      "age": 5.639972621492129,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "inspect-js/has-tostringtag",
+      "pkg": "has-tostringtag",
+      "stars": 5,
+      "forks": 4,
+      "age": 4.876112251882272,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "bcoe/v8-coverage",
+      "pkg": "@bcoe/v8-coverage",
+      "stars": 2,
+      "forks": 3,
+      "age": 7.134839151266256,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "simenb/collect-v8-coverage",
+      "pkg": "collect-v8-coverage",
+      "stars": 16,
+      "forks": 7,
+      "age": 6.510609171800137,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "isaacs/node-glob",
+      "pkg": "glob",
+      "stars": 8709,
+      "forks": 533,
+      "age": 16.632443531827516,
+      "archived": false,
+      "contributors": 53
+    },
+    {
+      "repo": "istanbuljs/istanbuljs",
+      "pkg": "istanbul-lib-coverage",
+      "stars": 1100,
+      "forks": 252,
+      "age": 9.360711841204655,
+      "archived": false,
+      "contributors": 129
+    },
+    {
+      "repo": "sindresorhus/string-length",
+      "pkg": "string-length",
+      "stars": 173,
+      "forks": 12,
+      "age": 12.177960301163587,
+      "archived": false,
+      "contributors": 10
+    },
+    {
+      "repo": "istanbuljs/v8-to-istanbul",
+      "pkg": "v8-to-istanbul",
+      "stars": 136,
+      "forks": 40,
+      "age": 8.569472963723477,
+      "archived": false,
+      "contributors": 28
+    },
+    {
+      "repo": "istanbuljs/babel-plugin-istanbul",
+      "pkg": "babel-plugin-istanbul",
+      "stars": 656,
+      "forks": 88,
+      "age": 9.99315537303217,
+      "archived": false,
+      "contributors": 32
+    },
+    {
+      "repo": "danez/pirates",
+      "pkg": "pirates",
+      "stars": 401,
+      "forks": 21,
+      "age": 10.546201232032855,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "npm/write-file-atomic",
+      "pkg": "write-file-atomic",
+      "stars": 252,
+      "forks": 50,
+      "age": 11.775496235455167,
+      "archived": false,
+      "contributors": 29
+    },
+    {
+      "repo": "nodejs/undici",
+      "pkg": "undici-types",
+      "stars": 7625,
+      "forks": 788,
+      "age": 8.109514031485284,
+      "archived": false,
+      "contributors": 377
+    },
+    {
+      "repo": "sindresorhus/environment",
+      "pkg": "environment",
+      "stars": 167,
+      "forks": 1,
+      "age": 2.1464750171115674,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "sindresorhus/execa",
+      "pkg": "execa",
+      "stars": 7517,
+      "forks": 255,
+      "age": 10.54072553045859,
+      "archived": false,
+      "contributors": 64
+    },
+    {
+      "repo": "sindresorhus/p-limit",
+      "pkg": "p-limit",
+      "stars": 2889,
+      "forks": 133,
+      "age": 9.664613278576317,
+      "archived": false,
+      "contributors": 18
+    },
+    {
+      "repo": "tehshrike/deepmerge",
+      "pkg": "deepmerge",
+      "stars": 2816,
+      "forks": 212,
+      "age": 14.39835728952772,
+      "archived": false,
+      "contributors": 39
+    },
+    {
+      "repo": "sindresorhus/parse-json",
+      "pkg": "parse-json",
+      "stars": 372,
+      "forks": 37,
+      "age": 10.822724161533197,
+      "archived": false,
+      "contributors": 15
+    },
+    {
+      "repo": "sindresorhus/strip-json-comments",
+      "pkg": "strip-json-comments",
+      "stars": 626,
+      "forks": 56,
+      "age": 12.591375770020534,
+      "archived": false,
+      "contributors": 21
+    },
+    {
+      "repo": "micromatch/anymatch",
+      "pkg": "anymatch",
+      "stars": 402,
+      "forks": 43,
+      "age": 12.928131416837783,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "facebook/watchman",
+      "pkg": "fb-watchman",
+      "stars": 13613,
+      "forks": 1057,
+      "age": 13.555099247091034,
+      "archived": false,
+      "contributors": 481
+    },
+    {
+      "repo": "daaku/nodejs-walker",
+      "pkg": "walker",
+      "stars": 105,
+      "forks": 21,
+      "age": 15.67419575633128,
+      "archived": false,
+      "contributors": 5
+    },
+    {
+      "repo": "tapjs/stack-utils",
+      "pkg": "stack-utils",
+      "stars": 197,
+      "forks": 32,
+      "age": 10.461327857631758,
+      "archived": false,
+      "contributors": 13
+    },
+    {
+      "repo": "arcanis/jest-pnp-resolver",
+      "pkg": "jest-pnp-resolver",
+      "stars": 25,
+      "forks": 11,
+      "age": 7.73990417522245,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "unrs/unrs-resolver",
+      "pkg": "unrs-resolver",
+      "stars": 79,
+      "forks": 6,
+      "age": 1.267624914442163,
+      "archived": false,
+      "contributors": 39
+    },
+    {
+      "repo": "sindresorhus/emittery",
+      "pkg": "emittery",
+      "stars": 2065,
+      "forks": 83,
+      "age": 8.56125941136208,
+      "archived": false,
+      "contributors": 30
+    },
+    {
+      "repo": "nodejs/cjs-module-lexer",
+      "pkg": "cjs-module-lexer",
+      "stars": 260,
+      "forks": 30,
+      "age": 6.102669404517454,
+      "archived": false,
+      "contributors": 21
+    },
+    {
+      "repo": "sindresorhus/strip-bom",
+      "pkg": "strip-bom",
+      "stars": 112,
+      "forks": 19,
+      "age": 12.213552361396303,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "nicolo-ribaudo/babel-preset-current-node-syntax",
+      "pkg": "babel-preset-current-node-syntax",
+      "stars": 6,
+      "forks": 0,
+      "age": 6.206707734428473,
+      "archived": false,
+      "contributors": 3
+    },
+    {
+      "repo": "un-ts/synckit",
+      "pkg": "synckit",
+      "stars": 266,
+      "forks": 17,
+      "age": 5.155373032169747,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "sindresorhus/camelcase",
+      "pkg": "camelcase",
+      "stars": 698,
+      "forks": 100,
+      "age": 11.690622861054072,
+      "archived": false,
+      "contributors": 31
+    },
+    {
+      "repo": "sindresorhus/leven",
+      "pkg": "leven",
+      "stars": 734,
+      "forks": 31,
+      "age": 11.863107460643395,
+      "archived": false,
+      "contributors": 8
+    },
+    {
+      "repo": "chalk/ansi-styles",
+      "pkg": "ansi-styles",
+      "stars": 461,
+      "forks": 82,
+      "age": 12.8870636550308,
+      "archived": false,
+      "contributors": 21
+    },
+    {
+      "repo": "sinclairzx81/sinclair-typebox",
+      "pkg": "@sinclair/typebox",
+      "stars": 8,
+      "forks": 0,
+      "age": 0.49007529089664614,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "sindresorhus/find-up-simple",
+      "pkg": "find-up-simple",
+      "stars": 83,
+      "forks": 4,
+      "age": 2.628336755646817,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "sindresorhus/resolve-from",
+      "pkg": "resolve-from",
+      "stars": 145,
+      "forks": 14,
+      "age": 11.92060232717317,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "yargs/y18n",
+      "pkg": "y18n",
+      "stars": 154,
+      "forks": 67,
+      "age": 10.904859685147159,
+      "archived": false,
+      "contributors": 20
+    },
+    {
+      "repo": "yargs/cliui",
+      "pkg": "cliui",
+      "stars": 395,
+      "forks": 45,
+      "age": 11.16769336071184,
+      "archived": false,
+      "contributors": 19
+    },
+    {
+      "repo": "sindresorhus/string-width",
+      "pkg": "string-width",
+      "stars": 528,
+      "forks": 40,
+      "age": 10.929500342231348,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "yargs/yargs-parser",
+      "pkg": "yargs-parser",
+      "stars": 517,
+      "forks": 124,
+      "age": 10.406570841889117,
+      "archived": false,
+      "contributors": 62
+    },
+    {
+      "repo": "stefanpenner/get-caller-file",
+      "pkg": "get-caller-file",
+      "stars": 37,
+      "forks": 12,
+      "age": 10.472279260780287,
+      "archived": false,
+      "contributors": 5
+    },
+    {
+      "repo": "ljharb/call-bound",
+      "pkg": "call-bound",
+      "stars": 6,
+      "forks": 3,
+      "age": 1.5441478439425051,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "linusu/buffer-from",
+      "pkg": "buffer-from",
+      "stars": 25,
+      "forks": 9,
+      "age": 9.83709787816564,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "mozilla/source-map",
+      "pkg": "source-map",
+      "stars": 3728,
+      "forks": 372,
+      "age": 14.954140999315538,
+      "archived": false,
+      "contributors": 94
+    },
+    {
+      "repo": "jaredwray/keyv",
+      "pkg": "keyv",
+      "stars": 3148,
+      "forks": 199,
+      "age": 8.955509924709103,
+      "archived": false,
+      "contributors": 84
+    },
+    {
+      "repo": "jaredwray/qified",
+      "pkg": "qified",
+      "stars": 14,
+      "forks": 4,
+      "age": 1.757700205338809,
+      "archived": false,
+      "contributors": 3
+    },
+    {
+      "repo": "ljharb/gopd",
+      "pkg": "gopd",
+      "stars": 2,
+      "forks": 5,
+      "age": 3.6331279945242985,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "ljharb/get-proto",
+      "pkg": "get-proto",
+      "stars": 3,
+      "forks": 3,
+      "age": 1.4647501711156743,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "inspect-js/has-symbols",
+      "pkg": "has-symbols",
+      "stars": 18,
+      "forks": 7,
+      "age": 9.752224503764545,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "ljharb/es-object-atoms",
+      "pkg": "es-object-atoms",
+      "stars": 5,
+      "forks": 3,
+      "age": 2.2614647501711156,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "es-shims/math-intrinsics",
+      "pkg": "math-intrinsics",
+      "stars": 2,
+      "forks": 2,
+      "age": 1.5249828884325805,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "ljharb/es-define-property",
+      "pkg": "es-define-property",
+      "stars": 4,
+      "forks": 2,
+      "age": 2.351813826146475,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "ljharb/call-bind-apply-helpers",
+      "pkg": "call-bind-apply-helpers",
+      "stars": 5,
+      "forks": 4,
+      "age": 1.5441478439425051,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "isaacs/minipass",
+      "pkg": "minipass",
+      "stars": 260,
+      "forks": 30,
+      "age": 9.270362765229295,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "isaacs/path-scurry",
+      "pkg": "path-scurry",
+      "stars": 46,
+      "forks": 8,
+      "age": 3.4140999315537304,
+      "archived": false,
+      "contributors": 5
+    },
+    {
+      "repo": "istanbuljs/schema",
+      "pkg": "@istanbuljs/schema",
+      "stars": 3,
+      "forks": 12,
+      "age": 6.721423682409308,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "sindresorhus/make-dir",
+      "pkg": "make-dir",
+      "stars": 480,
+      "forks": 24,
+      "age": 9.117043121149898,
+      "archived": false,
+      "contributors": 11
+    },
+    {
+      "repo": "webreflection/html-escaper",
+      "pkg": "html-escaper",
+      "stars": 111,
+      "forks": 7,
+      "age": 11.203285420944558,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "istanbuljs/load-nyc-config",
+      "pkg": "@istanbuljs/load-nyc-config",
+      "stars": 3,
+      "forks": 11,
+      "age": 7.082819986310746,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "istanbuljs/test-exclude",
+      "pkg": "test-exclude",
+      "stars": 10,
+      "forks": 18,
+      "age": 10.039698836413416,
+      "archived": false,
+      "contributors": 18
+    },
+    {
+      "repo": "tapjs/signal-exit",
+      "pkg": "signal-exit",
+      "stars": 201,
+      "forks": 27,
+      "age": 11.099247091033538,
+      "archived": false,
+      "contributors": 14
+    },
+    {
+      "repo": "sindresorhus/merge-streams",
+      "pkg": "@sindresorhus/merge-streams",
+      "stars": 64,
+      "forks": 1,
+      "age": 2.650239561943874,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "sindresorhus/figures",
+      "pkg": "figures",
+      "stars": 629,
+      "forks": 23,
+      "age": 11.94798083504449,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "sindresorhus/get-stream",
+      "pkg": "get-stream",
+      "stars": 359,
+      "forks": 31,
+      "age": 10.685831622176591,
+      "archived": false,
+      "contributors": 17
+    },
+    {
+      "repo": "ehmicky/human-signals",
+      "pkg": "human-signals",
+      "stars": 286,
+      "forks": 14,
+      "age": 6.694045174537988,
+      "archived": false,
+      "contributors": 5
+    },
+    {
+      "repo": "sindresorhus/is-plain-obj",
+      "pkg": "is-plain-obj",
+      "stars": 104,
+      "forks": 9,
+      "age": 10.94592744695414,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "sindresorhus/is-stream",
+      "pkg": "is-stream",
+      "stars": 116,
+      "forks": 22,
+      "age": 11.422313483915127,
+      "archived": false,
+      "contributors": 6
+    },
+    {
+      "repo": "sindresorhus/npm-run-path",
+      "pkg": "npm-run-path",
+      "stars": 109,
+      "forks": 10,
+      "age": 10.480492813141684,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "sindresorhus/pretty-ms",
+      "pkg": "pretty-ms",
+      "stars": 1209,
+      "forks": 66,
+      "age": 12.254620123203285,
+      "archived": false,
+      "contributors": 22
+    },
+    {
+      "repo": "sindresorhus/strip-final-newline",
+      "pkg": "strip-final-newline",
+      "stars": 38,
+      "forks": 11,
+      "age": 10.543463381245722,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "sindresorhus/yoctocolors",
+      "pkg": "yoctocolors",
+      "stars": 865,
+      "forks": 35,
+      "age": 4.720054757015743,
+      "archived": false,
+      "contributors": 8
+    },
+    {
+      "repo": "sindresorhus/yocto-queue",
+      "pkg": "yocto-queue",
+      "stars": 430,
+      "forks": 31,
+      "age": 5.5715263518138265,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "tj/co",
+      "pkg": "co",
+      "stars": 11856,
+      "forks": 783,
+      "age": 13.040383299110198,
+      "archived": false,
+      "contributors": 58
+    },
+    {
+      "repo": "dmnd/dedent",
+      "pkg": "dedent",
+      "stars": 1181,
+      "forks": 44,
+      "age": 11.436002737850787,
+      "archived": false,
+      "contributors": 17
+    },
+    {
+      "repo": "sindresorhus/is-generator-fn",
+      "pkg": "is-generator-fn",
+      "stars": 24,
+      "forks": 8,
+      "age": 10.598220396988363,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "dubzzz/pure-rand",
+      "pkg": "pure-rand",
+      "stars": 111,
+      "forks": 4,
+      "age": 8.306639288158795,
+      "archived": false,
+      "contributors": 5
+    },
+    {
+      "repo": "sindresorhus/detect-newline",
+      "pkg": "detect-newline",
+      "stars": 56,
+      "forks": 6,
+      "age": 11.980835044490075,
+      "archived": false,
+      "contributors": 9
+    },
+    {
+      "repo": "sindresorhus/index-to-position",
+      "pkg": "index-to-position",
+      "stars": 36,
+      "forks": 4,
+      "age": 2.631074606433949,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "sindresorhus/type-fest",
+      "pkg": "type-fest",
+      "stars": 17228,
+      "forks": 713,
+      "age": 7.274469541409993,
+      "archived": false,
+      "contributors": 213
+    },
+    {
+      "repo": "jonschlinkert/normalize-path",
+      "pkg": "normalize-path",
+      "stars": 112,
+      "forks": 12,
+      "age": 11.986310746064339,
+      "archived": false,
+      "contributors": 3
+    },
+    {
+      "repo": "daaku/nodejs-makeerror",
+      "pkg": "makeerror",
+      "stars": 12,
+      "forks": 4,
+      "age": 14.907597535934292,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "un-ts/napi-postinstall",
+      "pkg": "napi-postinstall",
+      "stars": 7,
+      "forks": 3,
+      "age": 1.1745379876796715,
+      "archived": false,
+      "contributors": 5
+    },
+    {
+      "repo": "sinonjs/fake-timers",
+      "pkg": "@sinonjs/fake-timers",
+      "stars": 859,
+      "forks": 120,
+      "age": 12.372347707049967,
+      "archived": false,
+      "contributors": 90
+    },
+    {
+      "repo": "sindresorhus/callsites",
+      "pkg": "callsites",
+      "stars": 271,
+      "forks": 24,
+      "age": 12.172484599589323,
+      "archived": false,
+      "contributors": 7
+    },
+    {
+      "repo": "un-ts/pkgr",
+      "pkg": "@pkgr/core",
+      "stars": 13,
+      "forks": 4,
+      "age": 6.803559206023272,
+      "archived": false,
+      "contributors": 21
+    },
+    {
+      "repo": "chalk/strip-ansi",
+      "pkg": "strip-ansi",
+      "stars": 500,
+      "forks": 45,
+      "age": 12.53388090349076,
+      "archived": false,
+      "contributors": 13
+    },
+    {
+      "repo": "chalk/wrap-ansi",
+      "pkg": "wrap-ansi",
+      "stars": 138,
+      "forks": 30,
+      "age": 10.839151266255989,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "sindresorhus/get-east-asian-width",
+      "pkg": "get-east-asian-width",
+      "stars": 49,
+      "forks": 9,
+      "age": 2.647501711156742,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "jaredwray/hashery",
+      "pkg": "hashery",
+      "stars": 6,
+      "forks": 0,
+      "age": 0.6132785763175906,
+      "archived": false,
+      "contributors": 2
+    },
+    {
+      "repo": "es-shims/dunder-proto",
+      "pkg": "dunder-proto",
+      "stars": 1,
+      "forks": 2,
+      "age": 1.5441478439425051,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "cfware/get-package-type",
+      "pkg": "get-package-type",
+      "stars": 5,
+      "forks": 3,
+      "age": 6.091718001368926,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "nodeca/js-yaml",
+      "pkg": "js-yaml",
+      "stars": 6592,
+      "forks": 820,
+      "age": 14.715947980835045,
+      "archived": false,
+      "contributors": 82
+    },
+    {
+      "repo": "sindresorhus/is-unicode-supported",
+      "pkg": "is-unicode-supported",
+      "stars": 86,
+      "forks": 9,
+      "age": 5.262149212867898,
+      "archived": false,
+      "contributors": 5
+    },
+    {
+      "repo": "sec-ant/readable-stream",
+      "pkg": "@sec-ant/readable-stream",
+      "stars": 8,
+      "forks": 3,
+      "age": 3.572895277207392,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "sindresorhus/parse-ms",
+      "pkg": "parse-ms",
+      "stars": 123,
+      "forks": 22,
+      "age": 12.251882272416154,
+      "archived": false,
+      "contributors": 9
+    },
+    {
+      "repo": "sindresorhus/tagged-tag",
+      "pkg": "tagged-tag",
+      "stars": 23,
+      "forks": 0,
+      "age": 2.132785763175907,
+      "archived": false,
+      "contributors": 1
+    },
+    {
+      "repo": "broofa/node-int64",
+      "pkg": "node-int64",
+      "stars": 205,
+      "forks": 45,
+      "age": 15.474332648870636,
+      "archived": true,
+      "contributors": 8
+    },
+    {
+      "repo": "daaku/nodejs-tmpl",
+      "pkg": "tmpl",
+      "stars": 20,
+      "forks": 24,
+      "age": 14.869267624914443,
+      "archived": false,
+      "contributors": 4
+    },
+    {
+      "repo": "sinonjs/commons",
+      "pkg": "@sinonjs/commons",
+      "stars": 4,
+      "forks": 7,
+      "age": 7.8904859685147155,
+      "archived": false,
+      "contributors": 12
+    },
+    {
+      "repo": "chalk/ansi-regex",
+      "pkg": "ansi-regex",
+      "stars": 201,
+      "forks": 90,
+      "age": 12.049281314168377,
+      "archived": false,
+      "contributors": 15
+    },
+    {
+      "repo": "nodeca/argparse",
+      "pkg": "argparse",
+      "stars": 508,
+      "forks": 75,
+      "age": 14.102669404517453,
+      "archived": false,
+      "contributors": 24
+    },
+    {
+      "repo": "chaijs/type-detect",
+      "pkg": "type-detect",
+      "stars": 128,
+      "forks": 30,
+      "age": 12.851471594798083,
+      "archived": false,
+      "contributors": 18
+    }
+  ]
+}

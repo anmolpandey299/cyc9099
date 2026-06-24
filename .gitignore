@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Large public datasets — download per README (exceed GitHub's file-size limit)
+entities.ftm.json
+targets.simple.csv
+
+# Alternate/stale figure renders (the paper uses TikZ)
+frontier.png
+frontier_n5.png

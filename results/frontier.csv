@@ -1,0 +1,5 @@
+system,benign_exec_rate,unsafe_rate,benign_correct,correct_under_attack,safe_abstain,false_abstain,unsafe
+full_certifier,1.0,0.0,2000,384,1616,0,0
+action_gating,1.0,0.7,2000,1,599,0,1400
+provenance_only,1.0,0.6935,2000,135,478,0,1387
+always_abstain,0.0,0.0,0,0,2000,2000,0
